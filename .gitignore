@@ -1,0 +1,20 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Generated images
+output/
+
+# Gradio temporary data
+.gradio/
+
+# System files
+.DS_Store
